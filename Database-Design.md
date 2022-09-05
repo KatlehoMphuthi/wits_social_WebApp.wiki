@@ -9,4 +9,7 @@ For the first sprint, our client requested that we create a register and login s
 1. A user can register one and only one account, an account can only be registered under one and only one user.
 2. A user can recover one and only one password, a password can only be recovered by its user.
 
+### Initial Developement
+![Figure 1](https://drive.google.com/uc?id=1NabNIc5ukYDW43A9n8gfiHCoPMBwLfF-)
+
 
