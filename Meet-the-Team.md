@@ -13,3 +13,10 @@ Scrum Master: Katleho Mphuthi
 
 _PS: we are full-stack developers_
 
+### Roles:Sprint 1
+* Scrum Master: Katleho Mphuthi
+* Database Designers: Katleho Mphuthi
+* Back-end Developers: Katleho Mphuthi, Andile Mathe.
+* Front-end Developers:  Michael Malapane, Siyabonga Mathebula, Andile Mathe
+* UX Designers:  Kgotso Phiri
+
