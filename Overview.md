@@ -1,7 +1,5 @@
 
 
-# Overview
-
 Wits Social:
 
 In this project, you will be designing and implementing a social media platform, taking inspiration from platforms like Twitter, Facebook, Instagram and WhatsApp. 
