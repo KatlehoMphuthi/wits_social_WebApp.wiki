@@ -1,0 +1,12 @@
+# Sprint 1
+
+### Procedures:
+
+For the first sprint, our client requested that we create a register and login system for their platform which will then lead to a landing page. We have chosen the user profile as a landing page so we will have to collect additional information for that page. We will create a database that stores and secures user credentials alongside the additional information, then use those details for the authentication process when logging in users.
+
+### Business Rules:
+
+1. A user can register one and only one account, an account can only be registered under one and only one user.
+2. A user can recover one and only one password, a password can only be recovered by its user.
+
+
