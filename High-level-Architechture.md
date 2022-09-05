@@ -1,0 +1,3 @@
+### Sprint 1
+
+The students interact with the wits social user interface by providing inputs in form of clicking buttons(sign up, sign in and submit) and entering data into forms(username, passwords, student number). For each interaction or request made by the user, the front end communicates with the back end through a firebase API and makes appropriate queries, depending on if the query was successful or not the backend provides feedback from the end and then passed it back to the user.
