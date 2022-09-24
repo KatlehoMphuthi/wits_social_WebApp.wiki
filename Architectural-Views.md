@@ -23,6 +23,24 @@ Shows how the components interact in the entire system.
 
 ## Process View:
 This view focuses on the dynamic aspect of the application, explaining the system processes and how they communicate. This is represented by activity and sequence diagrams. 
+## Physical View
+## Scenarios
 
+# Sprint 1
+
+## Logical view
+
+## Development View
+## Process View
+## Physical View
+## Scenarios
+
+# Sprint 2
+
+## Logical view
+## Development View
+## Process View
+## Physical View
+## Scenarios
 
   
