@@ -6,11 +6,15 @@ The students interact with the wits social user interface by providing inputs in
 
 _**Figure 1**: High-Level architecture
 
-![Figure 2](https://drive.google.com/uc?export=view&id=1k1ty5nNrNCMjU3IGkiN8nCUFfhnE7I9O)
+![Figure 2](https://drive.google.com/uc?export=view&id=1YE7EClo8oVMS5yWwD-6JwhFnD1XmtrK3)
 
-_**Figure 2**: User flow diagram
+_**Figure 2**: User flow diagram_
 
 # Sprint 2
-![Figure 2](https://drive.google.com/uc?export=view&id=)
+![Figure 3](https://drive.google.com/uc?export=view&id=13x-pjgMe98GFm1GxlG4fzJ6IaAKmc8wV)
 
-_**Figure 2**: User flow diagram
+_**Figure 3**: User flow diagram_
+
+![Figure 4](https://drive.google.com/uc?export=view&id=1RpFSZilqvlOXIBF4nkMXo6q8AjUmZ3rf)
+
+_**Figure 4**: High-Level architecture diagram_
