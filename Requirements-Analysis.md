@@ -1,4 +1,4 @@
-### Sprint 1
+## Sprint 1
 
 <html>
 <body>
@@ -30,5 +30,43 @@ US-4 | Given that I am a registered user and I forgot my password, if click the 
 US-5 | Given that I am a registered user when I sign in with the correct email and password, I should  be directed to the newsfeed of  the website
 
 </div></b><!--EndFragment-->
+</body>
+</html>
+
+## Sprint 2
+
+#### _User stories_
+
+<html>
+<body>
+<!--StartFragment--><b style="font-weight:normal;" id="docs-internal-guid-dc1d4e8f-7fff-f4ae-20ff-d2b9b4775743"><div dir="ltr" style="margin-left:0pt;" align="left">
+
+Identifier | User Story
+-- | --
+US-1 | As a registered user who is signed into the application, I want to be able to post pictures, and pictures with captions or text so that I and my followers can able to see my pictures, pictures with captions and text and texts on the newsfeed.
+US-2 | As a user, I want to be able to like other peoples' posts, so that they know that I liked their post.
+US-3 | As a user, I want to be able to comment on other peoples' posts, so that they can know what I think of their posts.
+US-4 | As a user, I want to be able to search for other users, so that I can follow them.
+US-5 | As a user, I want to be able to follow other users, so that I can see  their posts.
+
+</div></b><!--EndFragment-->
+</body>
+</html>
+
+#### _User Acceptance Test_
+
+<html>
+<body>
+<!--StartFragment--><b style="font-weight:normal;" id="docs-internal-guid-4e9d5ae5-7fff-1289-ef59-e86d2fee1ebe"><div dir="ltr" style="margin-left:2.25pt;" align="left">
+
+Identifier | User Acceptance Test
+-- | --
+US-1 | Given that I am a registered user that has signed in to the application and I have a picture or a picture with caption or text-only content ready when I click the post button on the “post feature” in the platform then I should be able to see my content on the newsfeed.
+US-2 | Given that I am a user who has logged in, when I go to the home page, then I should have the ability to like for the other person to see that I liked their post.
+US-3 | Given that I am a user when I am on the home page, then I should have the ability to comment on every other user's posts.
+US-4 | Given that I am a registered user that has logged in to the platform when I click the search bar then I should be able to type in the user's name and see their name appear.
+US-5 | Given that I am a registered user who is signed in to the platform, when I click the follow button/icon on a particular user then I should see that I am following that particular user.
+
+</div><p dir="ltr" style="line-height:1.38;margin-top:0pt;margin-bottom:0pt;"><span style="font-size:20pt;font-family:Arial;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;"><span style="width:100px;display:inline-block;position:relative;"></span></span></p></b><br class="Apple-interchange-newline"><!--EndFragment-->
 </body>
 </html>
