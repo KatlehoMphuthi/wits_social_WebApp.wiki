@@ -3,7 +3,7 @@
 Welcome to the blueprint of Wits Social. We will take you through the different aspects of this application.  The main purpose of the architectural view is to show what the system is on paper as well as show the different views of Wits Social. 
 
 # Views:
-The types of views that we will focus on logical, development, process, physical and scenarios views 
+The types of views that we will focus on are logical, development, process, physical and scenarios views 
 
 ## Logical View
 
@@ -57,6 +57,9 @@ _**Figure 6**: Use Case Scenarios Diagram for sprint 1_
 # Sprint 2
 
 ## Logical view
+![Figure 7](https://drive.google.com/uc?export=view&id=136qeBE36b5WHnXl1o37Yo9hbqKEFCdDA)
+_**Figure 7**: Class Diagram for sprint 2_
+
 ![Figure 8](https://drive.google.com/uc?export=view&id=1noBSg2Lc1bDzeHO3MYgUAQtUi8BBIhyM)
 
 _**Figure 8**: State Diagram for sprint 2_
