@@ -1,4 +1,4 @@
-### Sprint 1
+# Sprint 1
 
 #### Sprint 1 Review and Sprint 1 planning 
 
@@ -20,4 +20,28 @@ time: 11:00
 #### Backlog and Refinement
 
 Platform used: [Taiga](https://tree.taiga.io/project/katlehomphuthi-wits-social/taskboard/sprint-1-1853)
+
+# Sprint 2
+
+#### Sprint 1 Review and Sprint 1 planning 
+
+Date: 23 September 2022
+[Sprint Planning and Review](https://docs.google.com/document/d/1xvSh-AwsKSe5aiMQr6PckFdNJE7N8dggOmDeJRMSRuo/edit?usp=sharing)
+Time: 15:00
+
+
+#### Daily Scrum:
+
+Date: 06 September to 23 September 2022 at 20:00
+[Daily Scrum](https://docs.google.com/document/d/1CFpkM7dxQ5BrZQO7tcbdAGGid9zwyuPQxvJ7AuxXj_A/edit?usp=sharing) at 20:00
+Platform used: WhatsApp
+
+#### Sprint Retrospective 
+Date: 23 September 2022
+time: 20:00
+[Sprint Retrospective](https://docs.google.com/document/d/1eSsksfvjmdFqIDolfATO3QUGSDNABGg7ITrs4De3ca4/edit?usp=sharing)
+#### Backlog and Refinement
+
+Platform used: [Taiga](https://tree.taiga.io/project/katlehomphuthi-wits-social/taskboard/sprint-2-1265)
+
 
