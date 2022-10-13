@@ -83,4 +83,13 @@ _**Figure 12**: Deployment Diagram for sprint 2_
 ![Figure 13](https://drive.google.com/uc?export=view&id=1cxfo4mtmekAllZX3i5-lPODQtoFPS_bh)
 
 _**Figure 13**: Use Case Diagram for sprint 2_
+
+#Sprint 3
+
+## Logical View
+
+![Figure 15](https://drive.google.com/uc?export=view&id=1xAYljNXhG_MT73oehk-WK307kWC7u6SY)
+
+_**Figure 15**: State Diagram for sprint 2_
+
   
