@@ -84,7 +84,7 @@ _**Figure 12**: Deployment Diagram for sprint 2_
 
 _**Figure 13**: Use Case Diagram for sprint 2_
 
-#Sprint 3
+# Sprint 3
 
 ## Logical View
 
