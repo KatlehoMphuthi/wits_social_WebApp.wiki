@@ -90,6 +90,6 @@ _**Figure 13**: Use Case Diagram for sprint 2_
 
 ![Figure 15](https://drive.google.com/uc?export=view&id=1xAYljNXhG_MT73oehk-WK307kWC7u6SY)
 
-_**Figure 15**: State Diagram for sprint 2_
+_**Figure 15**: State Diagram for sprint 3_
 
   
