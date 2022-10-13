@@ -87,9 +87,33 @@ _**Figure 13**: Use Case Diagram for sprint 2_
 # Sprint 3
 
 ## Logical View
+![Figure 14](https://drive.google.com/uc?export=view&id=183eEYwa2onxarFw6SEmgZeLKOlGvWvB)
+
+_**Figure 14**: Class Diagram for sprint 3_
 
 ![Figure 15](https://drive.google.com/uc?export=view&id=1xAYljNXhG_MT73oehk-WK307kWC7u6SY)
 
 _**Figure 15**: State Diagram for sprint 3_
 
-  
+
+## Development View
+![Figure 16](https://drive.google.com/uc?export=view&id=1HDKq-Ey-cHX1ylwOGFrL4IMLr9CqqRJd)
+
+_**Figure 16**: Component Diagram for sprint 3_
+
+## Process View
+![Figure 17](https://drive.google.com/uc?export=view&id=1RE6146kW0CBsRk-5qfd32rWthZdAKd-T)
+
+_**Figure 17**: Activity Diagram for sprint 3_
+
+![Figure 18](https://drive.google.com/uc?export=view&id=1fWIbJnrdd4pFbZXXw-wuEEncXfGVVevI)
+
+_**Figure 18**: Sequence Diagram for sprint 3_
+## Physical View
+![Figure 19](https://drive.google.com/uc?export=view&id=11ssZ2WwBdiXqDAuqH_mW2ngJ8AVCQEJb)
+_**Figure 19**: Deployment Diagram for sprint 3_
+
+## Scenarios
+![Figure 20](https://drive.google.com/uc?export=view&id=1Qs1EDsljTXr8EM3SB51Z6y10V3PrlgOf)
+
+_**Figure 20**: Use Case Diagram for sprint 3_
