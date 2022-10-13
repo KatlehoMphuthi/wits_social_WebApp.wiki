@@ -14,6 +14,14 @@ The client requested that the web application:
 * Users should be able to like a post
 * Users should be able to comment on a post
 
+### Sprint 3
+
+The client requested that the web application:
+
+* That users should have Profile pages 
+* Users should be able to share a post
+* Users should be able to edit their profiles
+
 
 
 
