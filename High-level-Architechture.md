@@ -18,3 +18,21 @@ _**Figure 3**: User flow diagram_
 ![Figure 4](https://drive.google.com/uc?export=view&id=1RpFSZilqvlOXIBF4nkMXo6q8AjUmZ3rf)
 
 _**Figure 4**: High-Level architecture diagram_
+
+# Sprint 3
+
+![Figure 5](https://drive.google.com/uc?export=view&id=1v5qgYA4gfrJRO1oUNfW-t_8mUbRsNtDp)
+
+_**Figure 5a**: Explore flow diagram_
+
+![Figure 5](https://drive.google.com/uc?export=view&id=1rAFOOiFA8QpgUmEqoosSrH0TlFNVoZTu)
+
+_**Figure 5b**: Profile flow diagram_
+
+![Figure 5](https://drive.google.com/uc?export=view&id=1A7cfdha49EiXTtkWkpBj4CZXKgZ3EV8Z)
+
+_**Figure 5c**: Share flow diagram_
+
+![Figure 6](https://drive.google.com/uc?export=view&id=1GtEOOBGJAeWGuzwvl2sMQekLxcLyjgB4)
+
+_**Figure 6**: High-Level architecture diagram_
