@@ -41,7 +41,7 @@ _**Figure 6**: High-Level architecture diagram_
 # Sprint 4
 
 
-![Figure 7](https://drive.google.com/uc?export=view&id=1DjCBUlCzZs7vjOExVdmIlATR4g6dqDds)
+![Figure 7](https://drive.google.com/uc?export=view&id=1GDBBdwPD8RAr8QyNQwoO1xdt-MYRV5K3)
 
 _**Figure 7**: High-Level architecture diagram_
 
