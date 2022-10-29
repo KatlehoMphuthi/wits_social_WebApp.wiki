@@ -87,7 +87,7 @@ time: 20:00
 #### Sprint 4 Review and Sprint 4 planning 
 
 Date: 28 October 2022
-[Sprint Planning and Review](https://docs.google.com/document/d/1xvSh-AwsKSe5aiMQr6PckFdNJE7N8dggOmDeJRMSRuo/edit?usp=sharing)
+[Sprint Planning and Review](https://docs.google.com/document/d/1WiSPGoTAc1gXWRQSFLinfp_bfWj1sH6_HBrFZ1ZGzhQ/edit)
 Time: 17:00
 
 #### Backlog and Refinement
