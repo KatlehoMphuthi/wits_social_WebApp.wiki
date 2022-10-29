@@ -36,3 +36,21 @@ _**Figure 5c**: Share flow diagram_
 ![Figure 6](https://drive.google.com/uc?export=view&id=1GtEOOBGJAeWGuzwvl2sMQekLxcLyjgB4)
 
 _**Figure 6**: High-Level architecture diagram_
+
+
+# Sprint 4
+
+
+![Figure 7](https://drive.google.com/uc?export=view&id=1DjCBUlCzZs7vjOExVdmIlATR4g6dqDds)
+
+_**Figure 7**: High-Level architecture diagram_
+
+
+![Figure 8a](https://drive.google.com/uc?export=view&id=1MW_3lpTSM_gkCUfsErRC8vsoCd_6tk8w)
+
+_**Figure 8a**: Profile userflow diagram_
+
+
+![Figure 8b](https://drive.google.com/uc?export=view&id=1RkHuJcjLHUpqtQniuBgXyN8qe1pmbsC0)
+
+_**Figure 8b**: Themes userflow diagram_
