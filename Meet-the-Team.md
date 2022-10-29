@@ -36,4 +36,13 @@ _PS: we are full-stack developers_
 * Front-end Developers:  Michael Malapane, Siyabonga Mathebula, Andile Mathe, Kgotso Phiri
 * UX Designers:  Kgotso Phiri, Siyabonga Mathebula
 
+### Roles: Sprint 4
+
+* Scrum Master: Katleho Mphuthi
+* Database Designers: Katleho Mphuthi
+* Back-end Developers: Katleho Mphuthi
+* Front-end Developers:  Michael Malapane, Siyabonga Mathebula, Andile Mathe, Kgotso Phiri
+* UX Designers:  Kgotso Phiri, Siyabonga Mathebula,Andile Mathe
+
+
 
