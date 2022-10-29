@@ -93,4 +93,13 @@ _**Figure 3**: Initial ERD diagram_
 
 _**Figure 4**: Final ERD diagram_
 
+# Sprint 4: final Database Design
+
+From the above sprints, the database was already finalised as most of the client requirements were met for the purpose of the backend.
+So this is how the finalised database in terms of the SQL server:
+
+![Figure 5](https://drive.google.com/uc?export=view&id=1x5c2qAV4Ju1s9YbX2dS_7ac_P8nUVR3z)
+
+_**Figure 5**: Final ERD diagram as per Business Rules_
+
 
