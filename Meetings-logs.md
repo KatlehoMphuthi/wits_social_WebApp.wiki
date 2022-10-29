@@ -82,9 +82,9 @@ Date: 27 October 2022
 
 time: 20:00
 
-[Sprint Retrospective](https://docs.google.com/document/d/1eSsksfvjmdFqIDolfATO3QUGSDNABGg7ITrs4De3ca4/edit?usp=sharing)
+[Sprint Retrospective](https://docs.google.com/document/d/1GRXf1guZZYJLIuy1R7ifziZ6mQ3OuGEVlTY4Vb683sc/edit#heading=h.dbto3jsxifpf)
 
-#### Sprint 2 Review and Sprint 2 planning 
+#### Sprint 4 Review and Sprint 4 planning 
 
 Date: 28 October 2022
 [Sprint Planning and Review](https://docs.google.com/document/d/1xvSh-AwsKSe5aiMQr6PckFdNJE7N8dggOmDeJRMSRuo/edit?usp=sharing)
