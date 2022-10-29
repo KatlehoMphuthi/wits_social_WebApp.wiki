@@ -22,6 +22,14 @@ The client requested that the web application:
 * Users should be able to share a post
 * Users should be able to edit their profiles
 
+### Sprint 4
+
+The client requested that the web application:
+
+* That users should have Profile pictures
+* Users should be able to change the themes
+* Users should be able to can see their likes, followers, and the people they are following 
+
 
 
 
