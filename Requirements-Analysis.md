@@ -111,3 +111,42 @@ US-5 | Given that I am a user that is signed in when I go to my edit my profile 
 </body>
 </html>
 
+
+
+## Sprint 4
+
+#### _User stories_
+
+<html>
+<body>
+<!--StartFragment--><b style="font-weight:normal;" id="docs-internal-guid-dc1d4e8f-7fff-f4ae-20ff-d2b9b4775743"><div dir="ltr" style="margin-left:0pt;" align="left">
+
+Identifier | User Story
+-- | --
+US-1 | As a user who is signed in to the platform, I want to be able to update my profile picture so my followers and other users can see my new profile picture.
+US-2 | As a user, I want to be able to see what content other users have liked on their profile page so that I can be able to follow them based on what they have liked.
+US-3 | As a user who is signed into the application, I want to be able to see all the users that my followers are following so that I can follow them.
+US-4 | As a user who signed into the application, I want to change the theme of the application so that I  can customize my viewing experience.
+US-5 | As a user who is signed into the application,  I want to be able to see the users that follow me so that I can be able to go their profile pages and see their content and information.
+
+</div></b><!--EndFragment-->
+</body>
+</html>
+
+#### _User Acceptance Test_
+
+<html>
+<body>
+<!--StartFragment--><b style="font-weight:normal;" id="docs-internal-guid-4e9d5ae5-7fff-1289-ef59-e86d2fee1ebe"><div dir="ltr" style="margin-left:2.25pt;" align="left">
+
+Identifier | User Acceptance Test
+-- | --
+US-1 |Given that I am a user that signed into the platform/application when I  am on my profile page then I should have the ability to change my profile picture.
+US-2 | Given that I am a user that is signed in when I am in a user's profile and click on liked posts then I should see all the content that the particular user has liked.
+US-3 | Given that I am a user who is signed into the application and I am on a user's profile page when I click on the following tab then I should be able to see all the users following the particular user.
+US-4 | Given that I am a user who is signed into the application when I click on the toggle button on the home screen then I should be able to change the theme of the app.
+US-5 | Given that I am a user that is signed into the application and I am on my profile page when I  click on the ‘followers’ tab then I should be able to see all my followers.
+
+</div><p dir="ltr" style="line-height:1.38;margin-top:0pt;margin-bottom:0pt;"><span style="font-size:20pt;font-family:Arial;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;"><span style="width:100px;display:inline-block;position:relative;"></span></span></p></b><br class="Apple-interchange-newline"><!--EndFragment-->
+</body>
+</html>
