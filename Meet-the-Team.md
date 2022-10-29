@@ -38,6 +38,10 @@ _PS: we are full-stack developers_
 
 ### Roles: Sprint 4
 
+
+**Main Roles this sprint:**
+
+
 * Scrum Master: Katleho Mphuthi
 * Database Designers: Katleho Mphuthi
 * Back-end Developers: Katleho Mphuthi
