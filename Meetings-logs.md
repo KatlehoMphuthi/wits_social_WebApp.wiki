@@ -34,7 +34,7 @@ Time: 15:00
 #### Daily Scrum:
 
 Date: 06 September to 23 September 2022 at 20:00
-[Daily Scrum](https://docs.google.com/document/d/1CFpkM7dxQ5BrZQO7tcbdAGGid9zwyuPQxvJ7AuxXj_A/edit?usp=sharing) at 20:00
+[Daily Scrum](https://docs.google.com/document/d/1tevWponU5iT7N0BlUOFrTzWmWQ_QF0xfrWMMvX8hyXs/edit?usp=sharing) at 20:00
 Platform used: WhatsApp
 
 #### Sprint Retrospective 
