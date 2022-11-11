@@ -59,10 +59,10 @@ time: 20:00
 
 [Sprint Retrospective](https://docs.google.com/document/d/1uMAglwcKja6iUyMEmV94-bhu-o5-FvyFlFcuHf6DE0Y/edit?usp=sharing)
 
-#### Sprint 1 Review and Sprint 1 planning 
+#### Sprint Review and Sprint planning 
 
-Date: 23 September 2022
-[Sprint Planning and Review](https://docs.google.com/document/d/1xvSh-AwsKSe5aiMQr6PckFdNJE7N8dggOmDeJRMSRuo/edit?usp=sharing)
+Date: 22 September 2022
+[Sprint Planning and Review](https://docs.google.com/document/d/1tPyrmpxkH3WYMlN8NOqYUtAodna1f-GluBzymwuHu-g/edit?usp=sharing)
 Time: 15:00
 
 #### Backlog and Refinement
