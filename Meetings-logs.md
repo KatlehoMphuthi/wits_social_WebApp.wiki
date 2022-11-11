@@ -57,7 +57,7 @@ Date: 12 October 2022
 
 time: 20:00
 
-[Sprint Retrospective](https://docs.google.com/document/d/1eSsksfvjmdFqIDolfATO3QUGSDNABGg7ITrs4De3ca4/edit?usp=sharing)
+[Sprint Retrospective](https://docs.google.com/document/d/1uMAglwcKja6iUyMEmV94-bhu-o5-FvyFlFcuHf6DE0Y/edit?usp=sharing)
 
 #### Sprint 1 Review and Sprint 1 planning 
 
