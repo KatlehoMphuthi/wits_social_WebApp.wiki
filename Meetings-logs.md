@@ -75,7 +75,7 @@ Platform used: [Taiga](https://tree.taiga.io/project/katlehomphuthi-wits-social/
 #### Daily Scrums
 Date: 14 October to 27 October 2022 at 20:00
 
-[Daily Scrums](https://docs.google.com/document/d/1CFpkM7dxQ5BrZQO7tcbdAGGid9zwyuPQxvJ7AuxXj_A/edit#heading=h.mufgqvv1pc0y)
+[Daily Scrums](https://docs.google.com/document/d/1NHGyWoTP6NO5k4D-rMFL1Wf-mVIK2LsbtyvmprQaGVI/edit?usp=sharing)
 
 #### Sprint Retrospective
  
