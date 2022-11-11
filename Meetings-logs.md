@@ -9,7 +9,8 @@ Time: 20:00
 
 #### Daily Scrum:
 
-Date: 15 Aug to 05 September at 20:00
+Date: 10 Aug to 05 September at 20:00
+[Daily Scrum](https://docs.google.com/document/d/1ZeNWyIt0mz8eaGADXN_yxUohMQa5nm5yp6RDDe6cT5s/edit?usp=sharing)
 Platform used: WhatsApp
 
 #### Sprint Retrospective 
