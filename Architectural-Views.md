@@ -57,7 +57,7 @@ _**Figure 6**: Use Case Scenarios Diagram for sprint 1_
 # Sprint 2
 
 ## Logical view
-![Figure 7](https://drive.google.com/uc?export=view&id=136qeBE36b5WHnXl1o37Yo9hbqKEFCdDA)
+![Figure 7](https://drive.google.com/uc?export=view&id=1XMoC4tRtsB4ICwzGqO8mYGCc4A2xv9Bm)
 _**Figure 7**: Class Diagram for sprint 2_
 
 ![Figure 8](https://drive.google.com/uc?export=view&id=1noBSg2Lc1bDzeHO3MYgUAQtUi8BBIhyM)
